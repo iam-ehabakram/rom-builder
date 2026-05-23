@@ -1,0 +1,12 @@
+{
+    "os_version": "lineage-20.0",
+    "manifest_url": "https://github.com/LineageOS/android.git",
+    "local_manifest_url": "",
+    "device_name": "on7xelte",
+    "vendor": "samsung",
+    "build_target": "bacon",
+    "build_type": "userdebug",
+    "ccache": true,
+    "ccache_size": "30",
+    "clean_build": false
+}
